@@ -156,24 +156,37 @@
     var list = document.getElementById('fileList');
     if (!list) return;
 
-    list.innerHTML = '';
+    // Clear previous entries safely
+    while (list.firstChild) list.removeChild(list.firstChild);
+
     selectedFiles.forEach(function (file, index) {
       var item = document.createElement('div');
       item.className = 'file-item';
-      item.innerHTML =
-        '<span class="file-item__name" title="' + escapeHtml(file.name) + '">' + escapeHtml(file.name) + '</span>' +
-        '<span class="file-item__size">' + formatSize(file.size) + '</span>' +
-        '<button type="button" class="file-item__remove" aria-label="Remove ' + escapeHtml(file.name) + '" data-index="' + index + '">✕</button>';
-      list.appendChild(item);
-    });
 
-    // Attach remove handlers
-    list.querySelectorAll('.file-item__remove').forEach(function (btn) {
-      btn.addEventListener('click', function () {
-        var idx = parseInt(btn.getAttribute('data-index'), 10);
-        selectedFiles.splice(idx, 1);
+      var nameSpan = document.createElement('span');
+      nameSpan.className = 'file-item__name';
+      nameSpan.title = file.name;
+      nameSpan.textContent = file.name;
+
+      var sizeSpan = document.createElement('span');
+      sizeSpan.className = 'file-item__size';
+      sizeSpan.textContent = formatSize(file.size);
+
+      var removeBtn = document.createElement('button');
+      removeBtn.type = 'button';
+      removeBtn.className = 'file-item__remove';
+      removeBtn.setAttribute('aria-label', 'Remove ' + file.name);
+      removeBtn.setAttribute('data-index', String(index));
+      removeBtn.textContent = '✕';
+      removeBtn.addEventListener('click', function () {
+        selectedFiles.splice(index, 1);
         renderFileList();
       });
+
+      item.appendChild(nameSpan);
+      item.appendChild(sizeSpan);
+      item.appendChild(removeBtn);
+      list.appendChild(item);
     });
   }
 
