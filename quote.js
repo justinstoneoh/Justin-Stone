@@ -190,14 +190,6 @@
     });
   }
 
-  function escapeHtml(str) {
-    return str
-      .replace(/&/g, '&amp;')
-      .replace(/</g, '&lt;')
-      .replace(/>/g, '&gt;')
-      .replace(/"/g, '&quot;');
-  }
-
   function addFiles(files) {
     Array.prototype.forEach.call(files, function (file) {
       // Avoid duplicates by name+size
