@@ -1,12 +1,238 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Justin Stone — GitHub Pages</title>
-  </head>
-  <body>
-    <h1>GitHub Pages is live</h1>
-    <p>This site is being served from <code>index.html</code>.</p>
-  </body>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>PrecisionForge Metal Works — Precision Metal Manufacturing</title>
+  <meta name="description" content="CNC Machining, Laser Cutting, Welding, Powder Coating & Metal Fabrication. ISO 9001:2015 Certified. 48-hr prototypes. Troy, OH." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ══ NAVIGATION ══════════════════════════════════════════ -->
+  <nav class="nav" aria-label="Main navigation">
+    <div class="container nav__inner">
+      <a href="index.html" class="nav__logo">⚙ Precision<span>Forge</span></a>
+      <ul class="nav__links" role="list">
+        <li><a href="index.html"    class="nav__link">Home</a></li>
+        <li><a href="services.html" class="nav__link">Services</a></li>
+        <li><a href="about.html"    class="nav__link">About</a></li>
+        <li><a href="quote.html"    class="nav__link nav__link--cta">Get a Quote</a></li>
+        <li><a href="contact.html"  class="nav__link">Contact</a></li>
+      </ul>
+      <button class="nav__hamburger" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ══ HERO ════════════════════════════════════════════════ -->
+  <section class="hero" aria-label="Hero">
+    <div class="container">
+      <div class="hero__content">
+        <p class="hero__eyebrow">ISO 9001:2015 Certified • Troy, Ohio</p>
+        <h1 class="hero__title">
+          Precision Metal Manufacturing —<br>
+          From <em>Concept</em> to Component
+        </h1>
+        <p class="hero__subtitle">
+          CNC Machining &bull; 3D Laser Cutting &bull; Welding &amp; Fabrication &bull; Powder Coating
+        </p>
+        <div class="hero__actions">
+          <a href="quote.html" class="btn-primary">Get an Instant Quote</a>
+          <a href="services.html" class="btn-secondary">View Our Services</a>
+        </div>
+      </div>
+    </div>
+    <div class="hero__scroll" aria-hidden="true">
+      <span>Scroll</span>
+      <span>↓</span>
+    </div>
+  </section>
+
+  <!-- ══ SERVICES OVERVIEW ═══════════════════════════════════ -->
+  <section class="section" id="services" aria-labelledby="services-heading">
+    <div class="container">
+      <h2 class="section-title" id="services-heading">Our Manufacturing Services</h2>
+      <p class="section-subtitle">Full-spectrum metal manufacturing under one roof — from raw material to finished part.</p>
+
+      <div class="services-grid">
+        <article class="card fade-in">
+          <span class="card__icon">⚙</span>
+          <h3 class="card__title">CNC Machining</h3>
+          <p class="card__text">3- to 5-axis precision milling, turning, and drilling with tolerances down to ±0.001".</p>
+          <a href="services.html#cnc" class="card__link">Learn More →</a>
+        </article>
+        <article class="card fade-in">
+          <span class="card__icon">✂</span>
+          <h3 class="card__title">Laser Cutting</h3>
+          <p class="card__text">High-definition 3D fiber laser cutting for sheet metal and tube profiles up to 1" steel.</p>
+          <a href="services.html#laser" class="card__link">Learn More →</a>
+        </article>
+        <article class="card fade-in">
+          <span class="card__icon">🔧</span>
+          <h3 class="card__title">Press Brake Forming</h3>
+          <p class="card__text">Precise bending and forming up to 10-foot lengths with our 250-ton press brake.</p>
+          <a href="services.html#pressbrake" class="card__link">Learn More →</a>
+        </article>
+        <article class="card fade-in">
+          <span class="card__icon">🔥</span>
+          <h3 class="card__title">Welding</h3>
+          <p class="card__text">Certified MIG, TIG, and robotic welding for structural and precision assemblies on all metals.</p>
+          <a href="services.html#welding" class="card__link">Learn More →</a>
+        </article>
+        <article class="card fade-in">
+          <span class="card__icon">🏗</span>
+          <h3 class="card__title">Metal Fabrication</h3>
+          <p class="card__text">Custom fabrication and stamping services delivering complex assemblies up to 400-ton stampings.</p>
+          <a href="services.html#fabrication" class="card__link">Learn More →</a>
+        </article>
+        <article class="card fade-in">
+          <span class="card__icon">🎨</span>
+          <h3 class="card__title">Powder Coating</h3>
+          <p class="card__text">200+ color options via electrostatic spray process for a durable, corrosion-resistant finish.</p>
+          <a href="services.html#coating" class="card__link">Learn More →</a>
+        </article>
+        <article class="card fade-in">
+          <span class="card__icon">🔬</span>
+          <h3 class="card__title">Prototyping</h3>
+          <p class="card__text">Rapid prototyping with 48-hour turnaround and first-article inspection for fast iteration.</p>
+          <a href="services.html#prototyping" class="card__link">Learn More →</a>
+        </article>
+        <article class="card fade-in">
+          <span class="card__icon">📦</span>
+          <h3 class="card__title">Assembly &amp; Kitting</h3>
+          <p class="card__text">Sub-assembly, full assembly, and custom kitting so your parts arrive ready for production.</p>
+          <a href="services.html#assembly" class="card__link">Learn More →</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ WHY CHOOSE US ═══════════════════════════════════════ -->
+  <section class="section section--dark" id="why-us" aria-labelledby="why-heading">
+    <div class="container">
+      <h2 class="section-title" id="why-heading">Why Choose PrecisionForge?</h2>
+      <p class="section-subtitle">We combine cutting-edge equipment with experienced craftsmen to deliver results you can count on.</p>
+
+      <div class="value-grid">
+        <div class="value-card fade-in">
+          <div class="value-card__icon">⚡</div>
+          <h3 class="value-card__title">48-Hour Prototypes</h3>
+          <p class="value-card__text">Upload your design today — hold a prototype in your hands within 48 hours. Our rapid turnaround keeps your development timeline on track.</p>
+        </div>
+        <div class="value-card fade-in">
+          <div class="value-card__icon">🎯</div>
+          <h3 class="value-card__title">Tolerances to ±0.001"</h3>
+          <p class="value-card__text">Precision is in our name and our process. Our 5-axis CNC centers and CMM inspection ensure every part meets your exact specifications.</p>
+        </div>
+        <div class="value-card fade-in">
+          <div class="value-card__icon">✅</div>
+          <h3 class="value-card__title">ISO 9001:2015 Certified</h3>
+          <p class="value-card__text">Our quality management system is independently certified. Every job follows documented processes with full traceability from raw material to shipping.</p>
+        </div>
+        <div class="value-card fade-in">
+          <div class="value-card__icon">🔗</div>
+          <h3 class="value-card__title">Single-Source Solution</h3>
+          <p class="value-card__text">From raw stock to finished, coated, kitted assemblies — we handle the entire supply chain so you deal with one vendor, one invoice, one point of contact.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ HOW IT WORKS ════════════════════════════════════════ -->
+  <section class="section" id="how-it-works" aria-labelledby="how-heading">
+    <div class="container">
+      <h2 class="section-title" id="how-heading">How It Works</h2>
+      <p class="section-subtitle">Getting your parts manufactured is simple. Three steps from design to delivery.</p>
+
+      <div class="steps">
+        <div class="step fade-in">
+          <div class="step__number">1</div>
+          <div>
+            <div class="step__icon">📐</div>
+            <h3 class="step__title">Upload Your Design</h3>
+            <p class="step__text">Submit your CAD files (DXF, DWG, STEP, STL) or blueprints via our quote form. Not ready? Sketches and dimensions work too.</p>
+          </div>
+        </div>
+        <div class="step fade-in">
+          <div class="step__number">2</div>
+          <div>
+            <div class="step__icon">💬</div>
+            <h3 class="step__title">Get an Estimate</h3>
+            <p class="step__text">Our engineers review your files and provide a detailed quote within 24 hours. Use our live estimator for an instant ballpark figure.</p>
+          </div>
+        </div>
+        <div class="step fade-in">
+          <div class="step__number">3</div>
+          <div>
+            <div class="step__icon">🏭</div>
+            <h3 class="step__title">We Manufacture It</h3>
+            <p class="step__text">Approve the quote and we get to work. We keep you updated at each stage, from material procurement to final inspection and shipping.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ CTA BANNER ══════════════════════════════════════════ -->
+  <section class="cta-banner" aria-label="Call to action">
+    <div class="container">
+      <h2 class="cta-banner__title">Ready to Start Your Project?</h2>
+      <p class="cta-banner__text">Upload your blueprints and receive a detailed quote from our engineering team within 24 hours.</p>
+      <a href="quote.html" class="btn-secondary">Upload Blueprints &amp; Get a Quote</a>
+    </div>
+  </section>
+
+  <!-- ══ FOOTER ══════════════════════════════════════════════ -->
+  <footer class="footer" aria-label="Site footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <div class="footer__logo">⚙ Precision<span>Forge</span> Metal Works</div>
+          <p class="footer__desc">Full-service precision metal manufacturing serving aerospace, automotive, agriculture, defense, and medical industries from Troy, Ohio since 1998.</p>
+          <a href="quote.html" class="btn-primary" style="font-size:0.88rem; padding:10px 20px;">Get a Quote</a>
+        </div>
+        <div>
+          <h3 class="footer__heading">Quick Links</h3>
+          <ul class="footer__links">
+            <li><a href="index.html"    class="footer__link">Home</a></li>
+            <li><a href="services.html" class="footer__link">Services</a></li>
+            <li><a href="about.html"    class="footer__link">About Us</a></li>
+            <li><a href="quote.html"    class="footer__link">Get a Quote</a></li>
+            <li><a href="contact.html"  class="footer__link">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer__heading">Contact Us</h3>
+          <div class="footer__contact-item">
+            <span class="icon">📍</span>
+            <span>123 Industrial Pkwy<br>Troy, OH 45373</span>
+          </div>
+          <div class="footer__contact-item">
+            <span class="icon">📞</span>
+            <span><a href="tel:9375550100" class="footer__link">(937) 555-0100</a></span>
+          </div>
+          <div class="footer__contact-item">
+            <span class="icon">✉</span>
+            <span><a href="mailto:info@precisionforge.com" class="footer__link">info@precisionforge.com</a></span>
+          </div>
+          <div class="footer__contact-item">
+            <span class="icon">🕐</span>
+            <span>Mon–Fri 7AM–5PM EST</span>
+          </div>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p class="footer__copy">&copy; 2024 PrecisionForge Metal Works. All rights reserved.</p>
+        <p class="footer__tagline">Crafted with <span>precision</span> in Troy, Ohio.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
 </html>

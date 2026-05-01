@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contact Us — PrecisionForge Metal Works</title>
+  <meta name="description" content="Contact PrecisionForge Metal Works in Troy, Ohio. Phone: (937) 555-0100. Email: info@precisionforge.com. Mon–Fri 7AM–5PM EST." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ══ NAVIGATION ══════════════════════════════════════════ -->
+  <nav class="nav" aria-label="Main navigation">
+    <div class="container nav__inner">
+      <a href="index.html" class="nav__logo">⚙ Precision<span>Forge</span></a>
+      <ul class="nav__links" role="list">
+        <li><a href="index.html"    class="nav__link">Home</a></li>
+        <li><a href="services.html" class="nav__link">Services</a></li>
+        <li><a href="about.html"    class="nav__link">About</a></li>
+        <li><a href="quote.html"    class="nav__link nav__link--cta">Get a Quote</a></li>
+        <li><a href="contact.html"  class="nav__link">Contact</a></li>
+      </ul>
+      <button class="nav__hamburger" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ══ PAGE HERO ═══════════════════════════════════════════ -->
+  <section class="page-hero" aria-label="Contact hero">
+    <div class="container">
+      <p class="page-hero__eyebrow">Reach Out</p>
+      <h1 class="page-hero__title">Get In Touch</h1>
+      <p class="page-hero__subtitle">Have a project in mind? Our team is ready to help — reach out and we'll get back to you within one business day.</p>
+    </div>
+  </section>
+
+  <!-- ══ CONTACT SECTION ═════════════════════════════════════ -->
+  <section class="section" aria-labelledby="contact-heading">
+    <div class="container">
+      <h2 class="section-title" id="contact-heading" style="display:none">Contact</h2>
+      <div class="contact-layout">
+
+        <!-- FORM -->
+        <div class="contact-form-wrap fade-in">
+          <h2 style="font-family:'Barlow',sans-serif; font-weight:700; font-size:1.4rem; color:var(--text-dark); margin-bottom:24px;">Send Us a Message</h2>
+
+          <form id="contactForm" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="contactName" class="form-label">Full Name <span class="required">*</span></label>
+                <input type="text" id="contactName" class="form-control" placeholder="Jane Smith" autocomplete="name" />
+                <span class="form-error" id="contactNameError">Please enter your name.</span>
+              </div>
+              <div class="form-group">
+                <label for="contactEmail" class="form-label">Email Address <span class="required">*</span></label>
+                <input type="email" id="contactEmail" class="form-control" placeholder="jane@company.com" autocomplete="email" />
+                <span class="form-error" id="contactEmailError">Please enter a valid email address.</span>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="contactPhone" class="form-label">Phone Number</label>
+                <input type="tel" id="contactPhone" class="form-control" placeholder="(937) 555-0100" autocomplete="tel" />
+              </div>
+              <div class="form-group">
+                <label for="contactSubject" class="form-label">Subject <span class="required">*</span></label>
+                <select id="contactSubject" class="form-control">
+                  <option value="">Select a subject…</option>
+                  <option value="quote">Request a Quote</option>
+                  <option value="general">General Inquiry</option>
+                  <option value="order">Existing Order</option>
+                  <option value="quality">Quality / Returns</option>
+                  <option value="careers">Careers</option>
+                  <option value="other">Other</option>
+                </select>
+                <span class="form-error" id="contactSubjectError">Please select a subject.</span>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="contactMessage" class="form-label">Message <span class="required">*</span></label>
+              <textarea id="contactMessage" class="form-control" placeholder="Tell us about your project or question…" rows="6"></textarea>
+              <span class="form-error" id="contactMessageError">Please enter a message.</span>
+            </div>
+
+            <button type="submit" class="btn-primary" style="width:100%">Send Message</button>
+          </form>
+
+          <!-- Success -->
+          <div class="success-message" id="contactSuccess" aria-live="polite">
+            <div class="success-message__icon">✅</div>
+            <h3 class="success-message__title">Message Sent!</h3>
+            <p class="success-message__text">
+              Thank you for reaching out. A member of our team will respond to your inquiry within one business day.<br><br>
+              For urgent matters, call us directly at <a href="tel:9375550100" style="color:var(--accent)">(937) 555-0100</a>.
+            </p>
+            <a href="index.html" class="btn-primary">Return Home</a>
+          </div>
+        </div>
+
+        <!-- INFO -->
+        <div class="contact-info-wrap fade-in">
+          <div class="contact-info-card">
+            <div class="contact-info-card__icon">📍</div>
+            <div>
+              <div class="contact-info-card__label">Address</div>
+              <div class="contact-info-card__value">123 Industrial Pkwy<br>Troy, OH 45373</div>
+            </div>
+          </div>
+          <div class="contact-info-card">
+            <div class="contact-info-card__icon">📞</div>
+            <div>
+              <div class="contact-info-card__label">Phone</div>
+              <div class="contact-info-card__value">
+                <a href="tel:9375550100" style="color:inherit">(937) 555-0100</a>
+              </div>
+            </div>
+          </div>
+          <div class="contact-info-card">
+            <div class="contact-info-card__icon">✉</div>
+            <div>
+              <div class="contact-info-card__label">Email</div>
+              <div class="contact-info-card__value">
+                <a href="mailto:info@precisionforge.com" style="color:inherit">info@precisionforge.com</a>
+              </div>
+            </div>
+          </div>
+          <div class="contact-info-card">
+            <div class="contact-info-card__icon">🕐</div>
+            <div>
+              <div class="contact-info-card__label">Business Hours</div>
+              <div class="contact-info-card__value">
+                Monday – Friday<br>7:00 AM – 5:00 PM EST
+              </div>
+            </div>
+          </div>
+
+          <!-- Map placeholder -->
+          <div class="map-placeholder" role="img" aria-label="Map location coming soon">
+            <div class="map-placeholder__icon">📍</div>
+            <div class="map-placeholder__text">Map Coming Soon</div>
+            <div style="font-size:0.8rem; color:rgba(255,255,255,0.35); margin-top:4px;">Troy, OH 45373</div>
+          </div>
+
+          <div style="background:rgba(255,107,53,0.08); border:1px solid rgba(255,107,53,0.2); border-radius:8px; padding:20px;">
+            <p style="font-family:'Barlow',sans-serif; font-weight:700; font-size:0.95rem; color:var(--accent); margin-bottom:6px;">🚀 Need a faster response?</p>
+            <p style="font-size:0.88rem; color:#555; line-height:1.6;">For project quotes, visit our <a href="quote.html" style="color:var(--accent); font-weight:600;">Get a Quote</a> page to upload your files and receive a detailed estimate within 24 hours.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ FOOTER ══════════════════════════════════════════════ -->
+  <footer class="footer" aria-label="Site footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <div class="footer__logo">⚙ Precision<span>Forge</span> Metal Works</div>
+          <p class="footer__desc">Full-service precision metal manufacturing serving aerospace, automotive, agriculture, defense, and medical industries from Troy, Ohio since 1998.</p>
+          <a href="quote.html" class="btn-primary" style="font-size:0.88rem; padding:10px 20px;">Get a Quote</a>
+        </div>
+        <div>
+          <h3 class="footer__heading">Quick Links</h3>
+          <ul class="footer__links">
+            <li><a href="index.html"    class="footer__link">Home</a></li>
+            <li><a href="services.html" class="footer__link">Services</a></li>
+            <li><a href="about.html"    class="footer__link">About Us</a></li>
+            <li><a href="quote.html"    class="footer__link">Get a Quote</a></li>
+            <li><a href="contact.html"  class="footer__link">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer__heading">Contact Us</h3>
+          <div class="footer__contact-item">
+            <span class="icon">📍</span>
+            <span>123 Industrial Pkwy<br>Troy, OH 45373</span>
+          </div>
+          <div class="footer__contact-item">
+            <span class="icon">📞</span>
+            <span><a href="tel:9375550100" class="footer__link">(937) 555-0100</a></span>
+          </div>
+          <div class="footer__contact-item">
+            <span class="icon">✉</span>
+            <span><a href="mailto:info@precisionforge.com" class="footer__link">info@precisionforge.com</a></span>
+          </div>
+          <div class="footer__contact-item">
+            <span class="icon">🕐</span>
+            <span>Mon–Fri 7AM–5PM EST</span>
+          </div>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p class="footer__copy">&copy; 2024 PrecisionForge Metal Works. All rights reserved.</p>
+        <p class="footer__tagline">Crafted with <span>precision</span> in Troy, Ohio.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+  <script>
+    // Contact form validation & submit
+    (function () {
+      const form = document.getElementById('contactForm');
+      const success = document.getElementById('contactSuccess');
+      if (!form) return;
+
+      function showError(inputId, errorId) {
+        const input = document.getElementById(inputId);
+        const err   = document.getElementById(errorId);
+        if (input) input.classList.add('error');
+        if (err)   err.classList.add('visible');
+      }
+
+      function clearError(inputId, errorId) {
+        const input = document.getElementById(inputId);
+        const err   = document.getElementById(errorId);
+        if (input) input.classList.remove('error');
+        if (err)   err.classList.remove('visible');
+      }
+
+      ['contactName','contactEmail','contactSubject','contactMessage'].forEach(function (id) {
+        const el = document.getElementById(id);
+        if (el) {
+          el.addEventListener('input', function () {
+            clearError(id, id + 'Error');
+          });
+        }
+      });
+
+      form.addEventListener('submit', function (e) {
+        e.preventDefault();
+        let valid = true;
+
+        const name    = document.getElementById('contactName').value.trim();
+        const email   = document.getElementById('contactEmail').value.trim();
+        const subject = document.getElementById('contactSubject').value;
+        const message = document.getElementById('contactMessage').value.trim();
+
+        if (!name) { showError('contactName', 'contactNameError'); valid = false; }
+        else clearError('contactName', 'contactNameError');
+
+        const emailRe = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+        if (!email || !emailRe.test(email)) { showError('contactEmail', 'contactEmailError'); valid = false; }
+        else clearError('contactEmail', 'contactEmailError');
+
+        if (!subject) { showError('contactSubject', 'contactSubjectError'); valid = false; }
+        else clearError('contactSubject', 'contactSubjectError');
+
+        if (!message) { showError('contactMessage', 'contactMessageError'); valid = false; }
+        else clearError('contactMessage', 'contactMessageError');
+
+        if (valid) {
+          form.style.display = 'none';
+          success.classList.add('visible');
+          success.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+      });
+    })();
+  </script>
+</body>
+</html>
