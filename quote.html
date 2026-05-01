@@ -1,0 +1,362 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Get a Quote — PrecisionForge Metal Works</title>
+  <meta name="description" content="Get an instant quote for CNC machining, laser cutting, welding, fabrication, and more. Upload your files and receive a detailed estimate within 24 hours." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ══ NAVIGATION ══════════════════════════════════════════ -->
+  <nav class="nav" aria-label="Main navigation">
+    <div class="container nav__inner">
+      <a href="index.html" class="nav__logo">⚙ Precision<span>Forge</span></a>
+      <ul class="nav__links" role="list">
+        <li><a href="index.html"    class="nav__link">Home</a></li>
+        <li><a href="services.html" class="nav__link">Services</a></li>
+        <li><a href="about.html"    class="nav__link">About</a></li>
+        <li><a href="quote.html"    class="nav__link nav__link--cta">Get a Quote</a></li>
+        <li><a href="contact.html"  class="nav__link">Contact</a></li>
+      </ul>
+      <button class="nav__hamburger" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ══ PAGE HERO ═══════════════════════════════════════════ -->
+  <section class="page-hero" aria-label="Quote hero">
+    <div class="container">
+      <p class="page-hero__eyebrow">Instant Estimate + Expert Review</p>
+      <h1 class="page-hero__title">Get a Quote</h1>
+      <p class="page-hero__subtitle">Fill in your part details for a live cost estimate. Submit for a full engineering quote within 24 hours.</p>
+    </div>
+  </section>
+
+  <!-- ══ QUOTE LAYOUT ════════════════════════════════════════ -->
+  <section class="section" aria-labelledby="quote-heading" style="padding-top:48px;">
+    <div class="container">
+      <h2 id="quote-heading" style="display:none">Quote Form</h2>
+      <div class="quote-layout">
+
+        <!-- ── LEFT: FORM ─────────────────────────────────── -->
+        <div class="quote-form-wrap">
+
+          <!-- Success state -->
+          <div class="success-message" id="quoteSuccess" aria-live="polite">
+            <div class="success-message__icon">🎉</div>
+            <h3 class="success-message__title">Quote Request Received!</h3>
+            <p class="success-message__text">
+              Thank you for submitting your project details. Our engineering team will review your requirements and
+              send a detailed quote to your email address within <strong>24 business hours</strong>.<br><br>
+              Questions? Call us at <a href="tel:9375550100" style="color:var(--accent)">(937) 555-0100</a>.
+            </p>
+            <a href="index.html" class="btn-primary">Return Home</a>
+          </div>
+
+          <form id="quoteForm" novalidate>
+
+            <!-- ── Section 1: Project Info ─────────────────── -->
+            <p class="form-section-title">Project Information</p>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="projectName" class="form-label">Project Name <span class="required">*</span></label>
+                <input type="text" id="projectName" class="form-control" placeholder="e.g. Bracket Assembly Rev B" />
+                <span class="form-error" id="projectNameError">Project name is required.</span>
+              </div>
+              <div class="form-group">
+                <label for="companyName" class="form-label">Company Name</label>
+                <input type="text" id="companyName" class="form-control" placeholder="Acme Manufacturing Inc." autocomplete="organization" />
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="contactName" class="form-label">Contact Name <span class="required">*</span></label>
+                <input type="text" id="contactName" class="form-control" placeholder="Your full name" autocomplete="name" />
+                <span class="form-error" id="contactNameError">Contact name is required.</span>
+              </div>
+              <div class="form-group">
+                <label for="contactEmail" class="form-label">Email Address <span class="required">*</span></label>
+                <input type="email" id="contactEmail" class="form-control" placeholder="you@company.com" autocomplete="email" />
+                <span class="form-error" id="contactEmailError">A valid email address is required.</span>
+              </div>
+            </div>
+
+            <div class="form-group" style="max-width:340px;">
+              <label for="contactPhone" class="form-label">Phone Number</label>
+              <input type="tel" id="contactPhone" class="form-control" placeholder="(937) 555-0100" autocomplete="tel" />
+            </div>
+
+            <!-- ── Section 2: Part Details ─────────────────── -->
+            <p class="form-section-title">Part Details</p>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="material" class="form-label">Material</label>
+                <select id="material" class="form-control">
+                  <option value="">Select material…</option>
+                  <option value="steel">Steel (Carbon)</option>
+                  <option value="stainless">Stainless Steel</option>
+                  <option value="aluminum">Aluminum</option>
+                  <option value="copper">Copper</option>
+                  <option value="brass">Brass</option>
+                  <option value="titanium">Titanium</option>
+                  <option value="other">Other / Not Sure</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="quantity" class="form-label">Quantity</label>
+                <input type="number" id="quantity" class="form-control" placeholder="e.g. 50" min="1" />
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="thickness" class="form-label">Material Thickness</label>
+                <div class="input-with-unit">
+                  <input type="number" id="thickness" class="form-control" placeholder="e.g. 0.125" min="0" step="any" />
+                  <select id="thicknessUnit" class="form-control">
+                    <option value="in">in</option>
+                    <option value="mm">mm</option>
+                  </select>
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="tolerance" class="form-label">Tolerances Required</label>
+                <select id="tolerance" class="form-control">
+                  <option value="standard">Standard (±0.030")</option>
+                  <option value="precision">Precision (±0.010")</option>
+                  <option value="high">High Precision (±0.005")</option>
+                  <option value="ultra">Ultra Precision (±0.001")</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label">Part Dimensions (L × W × H)</label>
+              <div class="dims-row">
+                <div>
+                  <input type="number" id="dimL" class="form-control" placeholder="Length" min="0" step="any" aria-label="Length" />
+                </div>
+                <div>
+                  <input type="number" id="dimW" class="form-control" placeholder="Width" min="0" step="any" aria-label="Width" />
+                </div>
+                <div>
+                  <input type="number" id="dimH" class="form-control" placeholder="Height" min="0" step="any" aria-label="Height" />
+                </div>
+                <div>
+                  <select id="dimsUnit" class="form-control" aria-label="Dimension unit">
+                    <option value="in">in</option>
+                    <option value="mm">mm</option>
+                  </select>
+                </div>
+              </div>
+            </div>
+
+            <!-- ── Section 3: Services ─────────────────────── -->
+            <p class="form-section-title">Services Required <span class="required">*</span></p>
+            <span class="form-error" id="servicesError" style="display:none; margin-bottom:10px;">Please select at least one service.</span>
+
+            <div class="checkbox-grid" id="servicesGroup">
+              <label class="checkbox-item">
+                <input type="checkbox" id="svc-cnc" value="cnc" />
+                <span>⚙ CNC Machining</span>
+              </label>
+              <label class="checkbox-item">
+                <input type="checkbox" id="svc-laser" value="laser" />
+                <span>✂ Laser Cutting</span>
+              </label>
+              <label class="checkbox-item">
+                <input type="checkbox" id="svc-pressbrake" value="pressbrake" />
+                <span>🔧 Press Brake / Forming</span>
+              </label>
+              <label class="checkbox-item">
+                <input type="checkbox" id="svc-welding" value="welding" />
+                <span>🔥 Welding</span>
+              </label>
+              <label class="checkbox-item">
+                <input type="checkbox" id="svc-fabrication" value="fabrication" />
+                <span>🏗 Metal Fabrication</span>
+              </label>
+              <label class="checkbox-item">
+                <input type="checkbox" id="svc-powdercoat" value="powdercoat" />
+                <span>🎨 Powder Coating</span>
+              </label>
+              <label class="checkbox-item">
+                <input type="checkbox" id="svc-assembly" value="assembly" />
+                <span>📦 Assembly / Kitting</span>
+              </label>
+              <label class="checkbox-item">
+                <input type="checkbox" id="svc-prototyping" value="prototyping" />
+                <span>🔬 Prototyping</span>
+              </label>
+            </div>
+
+            <!-- ── Section 4: File Upload ──────────────────── -->
+            <p class="form-section-title" style="margin-top:28px;">Upload Files</p>
+            <p style="font-size:0.85rem; color:#888; margin-bottom:12px;">DXF, DWG, STEP, STL, PDF, JPG, PNG, TIFF accepted</p>
+
+            <div class="file-zone" id="fileZone" role="button" tabindex="0" aria-label="File upload area">
+              <span class="file-zone__icon">📁</span>
+              <p class="file-zone__title">Drop files here or <span>click to browse</span></p>
+              <p class="file-zone__hint">Supports: PDF, DXF, DWG, STEP, STL, JPG, PNG, TIFF</p>
+              <input type="file" id="fileInput" multiple
+                accept=".pdf,.dxf,.dwg,.step,.stp,.stl,.jpg,.jpeg,.png,.tiff,.tif"
+                aria-label="File input" tabindex="-1" />
+            </div>
+            <div class="file-list" id="fileList" aria-live="polite"></div>
+
+            <!-- ── Section 5: Description ──────────────────── -->
+            <p class="form-section-title">Project Description</p>
+            <div class="form-group">
+              <textarea id="projectDesc" class="form-control" rows="4"
+                placeholder="Describe your project, any special requirements, surface finish, secondary operations, etc."></textarea>
+            </div>
+
+            <!-- ── Section 6 & 7: Timeline & Budget ──────────  -->
+            <div class="form-row">
+              <div class="form-group">
+                <label for="timeline" class="form-label">Desired Timeline</label>
+                <select id="timeline" class="form-control">
+                  <option value="asap">ASAP / Rush</option>
+                  <option value="1-2w">1–2 Weeks</option>
+                  <option value="2-4w" selected>2–4 Weeks</option>
+                  <option value="1-2m">1–2 Months</option>
+                  <option value="flexible">Flexible</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="budget" class="form-label">Budget Range</label>
+                <select id="budget" class="form-control">
+                  <option value="">Not Sure</option>
+                  <option value="under500">Under $500</option>
+                  <option value="500-2k">$500 – $2,000</option>
+                  <option value="2k-10k">$2,000 – $10,000</option>
+                  <option value="10k-50k">$10,000 – $50,000</option>
+                  <option value="50kplus">$50,000+</option>
+                </select>
+              </div>
+            </div>
+
+            <button type="submit" class="btn-primary" style="width:100%; margin-top:12px; font-size:1.05rem; padding:14px;">
+              Submit for Quote
+            </button>
+
+            <p style="font-size:0.8rem; color:#999; text-align:center; margin-top:12px;">
+              By submitting you agree to be contacted by PrecisionForge Metal Works regarding your quote request.
+            </p>
+          </form>
+        </div>
+
+        <!-- ── RIGHT: ESTIMATOR ───────────────────────────── -->
+        <aside class="quote-estimator" aria-label="Live cost estimator" aria-live="polite">
+          <div class="estimator__header">
+            <h3>⚡ Live Cost Estimate</h3>
+          </div>
+
+          <div class="estimator__body">
+            <!-- Placeholder shown before enough data -->
+            <div id="estimatorPlaceholder" class="estimator__placeholder">
+              <div class="estimator__placeholder-icon">🧮</div>
+              <p>Fill in material, dimensions, quantity, and services to see an instant estimate.</p>
+            </div>
+
+            <!-- Live estimate (hidden until enough data) -->
+            <div id="estimatorResult" style="display:none;">
+              <div class="estimator__price">
+                <div class="estimator__price-range" id="priceRange">$0 – $0</div>
+                <div class="estimator__price-label">Estimated Range</div>
+              </div>
+
+              <div class="estimator__breakdown" id="estimatorBreakdown">
+                <div class="breakdown-row">
+                  <span class="breakdown-row__label">Material Cost</span>
+                  <span class="breakdown-row__value" id="brkMaterial">—</span>
+                </div>
+                <div class="breakdown-row">
+                  <span class="breakdown-row__label">Services</span>
+                  <span class="breakdown-row__value" id="brkServices">—</span>
+                </div>
+                <div class="breakdown-row">
+                  <span class="breakdown-row__label">Tolerance Adj.</span>
+                  <span class="breakdown-row__value" id="brkTolerance">—</span>
+                </div>
+                <div class="breakdown-row">
+                  <span class="breakdown-row__label">Qty Discount</span>
+                  <span class="breakdown-row__value" id="brkDiscount">—</span>
+                </div>
+              </div>
+
+              <p class="estimator__note">
+                Estimates are approximate and based on material volume and selected services.
+                Final pricing requires engineering file review.
+              </p>
+            </div>
+          </div>
+
+          <div class="estimator__footer">
+            <a href="#quoteForm" class="btn-primary">Get Official Quote</a>
+          </div>
+        </aside>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ FOOTER ══════════════════════════════════════════════ -->
+  <footer class="footer" aria-label="Site footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <div class="footer__logo">⚙ Precision<span>Forge</span> Metal Works</div>
+          <p class="footer__desc">Full-service precision metal manufacturing serving aerospace, automotive, agriculture, defense, and medical industries from Troy, Ohio since 1998.</p>
+          <a href="quote.html" class="btn-primary" style="font-size:0.88rem; padding:10px 20px;">Get a Quote</a>
+        </div>
+        <div>
+          <h3 class="footer__heading">Quick Links</h3>
+          <ul class="footer__links">
+            <li><a href="index.html"    class="footer__link">Home</a></li>
+            <li><a href="services.html" class="footer__link">Services</a></li>
+            <li><a href="about.html"    class="footer__link">About Us</a></li>
+            <li><a href="quote.html"    class="footer__link">Get a Quote</a></li>
+            <li><a href="contact.html"  class="footer__link">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer__heading">Contact Us</h3>
+          <div class="footer__contact-item">
+            <span class="icon">📍</span>
+            <span>123 Industrial Pkwy<br>Troy, OH 45373</span>
+          </div>
+          <div class="footer__contact-item">
+            <span class="icon">📞</span>
+            <span><a href="tel:9375550100" class="footer__link">(937) 555-0100</a></span>
+          </div>
+          <div class="footer__contact-item">
+            <span class="icon">✉</span>
+            <span><a href="mailto:info@precisionforge.com" class="footer__link">info@precisionforge.com</a></span>
+          </div>
+          <div class="footer__contact-item">
+            <span class="icon">🕐</span>
+            <span>Mon–Fri 7AM–5PM EST</span>
+          </div>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p class="footer__copy">&copy; 2024 PrecisionForge Metal Works. All rights reserved.</p>
+        <p class="footer__tagline">Crafted with <span>precision</span> in Troy, Ohio.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+  <script src="quote.js"></script>
+</body>
+</html>
