@@ -179,7 +179,8 @@
       removeBtn.setAttribute('data-index', String(index));
       removeBtn.textContent = '✕';
       removeBtn.addEventListener('click', function () {
-        selectedFiles.splice(index, 1);
+        var idx = selectedFiles.indexOf(file);
+        if (idx !== -1) selectedFiles.splice(idx, 1);
         renderFileList();
       });
 
